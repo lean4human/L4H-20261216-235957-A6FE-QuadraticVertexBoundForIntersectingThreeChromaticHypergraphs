@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235957-A6FE-QuadraticVertexBoundForIntersectingThreeChromaticHypergraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3e0f79cb02cd31599b3ec4586354de2ca2138d56dffc75adce8579a5e4f73c45",
+      "source": {
+        "revision": "af4507c30da550c168018fa23cee338c475ef08d",
+        "path": "README.md",
+        "sha256": "469a893261ab9161ca153d18cdbc97011736b425823bdc7f025a2187d13707a2",
+        "authors": [
+          "Paul Erdős",
+          "Saharon Shelah"
+        ],
+        "locator": "Erdős Problems 836, first main question under [Er74d], asking for a quadratic bound on the number of vertices. Erdős and Lovász define points on p. 609 and count them in Theorem 8 on p. 613.",
+        "prior_credit": "Paul Erdős and Saharon Shelah posed the question, as attributed in the index. Erdős and Lovász gave the equitable-partition construction in 1975. The index credits Noga Alon with a counterexample of the same form. Linmiao Xu formalized the disproof."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does an absolute constant $C>0$ exist such that for every $r$ and every $G$ satisfying the assumptions, $|V(G)|\\le C r^2$?",
+          "title": "Erdős Problem 836 on a quadratic vertex bound for intersecting three-chromatic hypergraphs",
+          "value": "A precise target lets a counterexample refute the proposed bound by counting vertices that actually occur in edges."
+        },
+        "zh": {
+          "statement": "是否存在绝对常数 $C>0$，使得对满足上述条件的每个 $r$ 和每个 $G$，都有 $|V(G)|\\le C r^2$？",
+          "title": "Erdős 第 836 题：相交且色数为三的超图的顶点数二次上界",
+          "value": "精确形式化让反例通过实际出现在边中的顶点数来否证所问的二次上界。"
+        }
+      }
+    }
+  }
 }
